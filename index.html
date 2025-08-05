@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html >
+<head>
+
+    <title>Happy Birthday!</title>
+    <style>
+        body {
+            text-align: center;
+            background-color:skyblue;
+            font-family: Arial, Helvetica, sans-serif;
+            text-decoration-thickness: 50px;
+        }
+
+        #gretting {
+            font-size: 36px;
+            font-weight: bold;
+            color: #ff69b4;
+
+        }
+
+        #birthday-image{
+            width: 30%;
+            height:auto;
+            border-radius: 50px;
+            box-shadow: 0 0 10px rgba(227, 16, 16, 0.2);
+        }
+
+        
+    </style>
+</head>
+<body>
+    <h1>Wish you Happy Birthday! </h1>
+
+    
+
+    <input id="name" type="text" placeholder="Enter the Birthday Person's name" >
+    <button onclick="showGreeting()">Wish!</button>
+     
+
+   
+    <p id="greeting"> </p> 
+   
+
+      <img id="birthday-image" src="birthdaycake.jpg" alt="birthdaycake">
+
+
+    <script>
+        
+        function showGreeting(){
+            const name= document.getElementById("name").value;
+            const greeting = `Wishing you a wonderful birthday, ${name}! 
+ May your day be filled with love, laughter, and celebration !` ;
+            
+            
+            document.getElementById("greeting").innerHTML=greeting;
+
+            
+
+        }
+    </script>
+   
+</body>
+</html>
